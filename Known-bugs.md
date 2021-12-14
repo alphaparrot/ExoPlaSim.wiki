@@ -1,3 +1,6 @@
+# Exoplasim does not function in Windows 10:
+
+****
 In Windows 10, exoplasim installs normally in python38, but 
 example does not run
 
