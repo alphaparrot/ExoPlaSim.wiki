@@ -1,4 +1,5 @@
-# exoplasim does not prodice output in Mint 21, pyfft cannot compiled.
+# exoplasim does not generate output in Mint 21, pyfft cannot compiled.
+"No module named 'exoplasim.pyfft'"
 
 At line 792 of file plasim.f90
 Fortran runtime warning: An array temporary was created for argument '_formal_183' of procedure 'mpputgp'
