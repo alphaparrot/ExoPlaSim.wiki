@@ -1,13 +1,28 @@
+I use Ubuntu 23.04
+
+lsb_release -a
+No LSB modules are available.
+Distributor ID:	Ubuntu
+Description:	Ubuntu 23.04
+Release:	23.04
+Codename:	lunar
+
+
 Command
 
  pip install exoplasim
 
 Fails, when it tries to install numpy.
 
-====================================================0
+
+Problem are also in other operating systems, that are not so new than ubuntu 23.04
+
+....
+
+====================================================
 
 
-ip install exoplasim
+pip install exoplasim
 Collecting exoplasim
   Using cached exoplasim-3.2.1.post2-py3-none-any.whl (21.9 MB)
 Collecting numpy<1.22,>=1.16
