@@ -1,5 +1,18 @@
-Exolasim does not install ubuntu 23.04, failed to build numpy
+Exoplasim does not install ubuntu 23.04, failed to build numpy
 
+Operatin system version:
+
+lsb_release -a 
+No LSB modules are available.
+Distributor ID:	Ubuntu
+Description:	Ubuntu 23.04
+Release:	23.04
+Codename:	lunar
+
+
+
+
+============================
 
 pip install exoplasim
 Collecting exoplasim
